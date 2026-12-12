@@ -120,6 +120,7 @@
     "tsup": "^8.3.5",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2",
+    "vite": "6.4.4",
     "vitest": "^5.0.2"
   },
   "keywords": [
@@ -140,8 +141,10 @@
   },
   "pnpm": {
     "overrides": {
-      "esbuild": ">=0.25.0",
-      "vite": "^6.4.2"
+      "esbuild": "0.28.2",
+      "vite": "6.4.4",
+      "postcss>source-map-js": "1.2.2",
+      "spawndamnit>cross-spawn": "7.1.1"
     }
   },
   "repository": {
